@@ -1,0 +1,239 @@
+{
+  "heading": "Division of Like and Unlike Fractions",
+  "topics": [
+    {
+      "heading": "Division of Like and Unlike Fractions",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": ["Find the quotient:",
+      { "fraction": { "whole": "", "numerator": 2, "denominator": 3 } },
+      "÷",
+      { "fraction": { "whole": "", "numerator": 1, "denominator": 6 } }],
+    "options": [
+      {"fraction": {"whole": "","numerator": 2, "denominator": 9}},
+      {"fraction": {"whole": "","numerator": 3, "denominator": 9}},
+      {"fraction": {"whole": "","numerator": 4, "denominator": 9}},
+      {"fraction": {"whole": "","numerator": 12, "denominator": 3}}
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "Which equation correctly represents the following division:"
+    ],
+    "options": [
+      { "image": "./assests/images/option/1.png" },
+      { "image": "./assests/images/option/2.png" },
+      { "image": "./assests/images/option/3.png" },
+      { "image": "./assests/images/option/4.png" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/1.png"
+  },
+  {
+    "questionNo": 3,
+    "question": ["Find the quotient:",
+      { "fraction": { "whole": "", "numerator": 5, "denominator": 8 } },
+      "÷",
+      { "fraction": { "whole": "", "numerator": 5, "denominator": 16 } }],
+    "options": [
+      {"fraction": {"whole": "","numerator": 25, "denominator": 80}},
+      {"fraction": {"whole": "","numerator": 1, "denominator": 2}},
+      {"fraction": {"whole": "","numerator": 80, "denominator": 40}},
+      {"fraction": {"whole": "","numerator": 2, "denominator": 3}}
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 4,
+    "question": ["Find the quotient:",
+      { "fraction": { "whole": "", "numerator": 3, "denominator": 4 } },
+      "÷",
+      { "fraction": { "whole": "", "numerator": 3, "denominator": 8 } }],
+    "options": [
+      {"fraction": {"whole": "","numerator": 12, "denominator": 2}},
+      {"fraction": {"whole": "","numerator": 12, "denominator": 16}},
+      {"fraction": {"whole": "","numerator": 24, "denominator": 12}},
+      {"fraction": {"whole": "","numerator": 9, "denominator": 32}}
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "State whether the following statement is true or false.<br>",
+      "Dividing ",
+      { "fraction": { "whole": "", "numerator": 5, "denominator": 6 } },
+      " by 2 gives ",
+      { "fraction": { "whole": "", "numerator": 5, "denominator": 12 } }
+    ],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/2.png"
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "State whether the following statement is true or false.<br>",
+      "Dividing ",
+      { "fraction": { "whole": "", "numerator": 2, "denominator": 5 } },
+      " by ",
+      { "fraction": { "whole": "", "numerator": 3, "denominator": 5 } }," gives ",
+      { "fraction": { "whole": "", "numerator": 2, "denominator": 3 } },"."
+    ],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/3.png"
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "A tray holds ",
+      { "fraction": { "whole": "", "numerator": 3, "denominator": 4 } },
+      " of a litre of water. Each ice cube uses ",
+      { "fraction": { "whole": "", "numerator": 1, "denominator": 12 } },
+      " of a litre. How many ice cubes can be made?"
+    ],
+    "options": [
+      {"fraction": {"whole": "","numerator": 36, "denominator": 5}},
+      {"fraction": {"whole": "","numerator": 36, "denominator": 4}},
+      {"fraction": {"whole": "","numerator": 24, "denominator": 4}},
+      {"fraction": {"whole": "","numerator": 12, "denominator": 2}}
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/4.png"
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "State whether the following statement is true or false.<br>",
+      "Dividing ",
+      { "fraction": { "whole": "", "numerator": 1, "denominator": 2 } }," by ",
+      { "fraction": { "whole": "", "numerator": 1, "denominator": 4 } }," means you are finding how many ",
+      { "fraction": { "whole": "", "numerator": 1, "denominator": 4 } }," parts fit into ",
+      { "fraction": { "whole": "", "numerator": 1, "denominator": 2 } },"."
+    ],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "Based on the diagram, Amelia says that the answer to the division is ",
+      { "fraction": { "whole": "", "numerator": 14, "denominator": 15 } },", whereas Ricky says that the answer is ",
+      { "fraction": { "whole": "", "numerator": 15, "denominator": 14 } },". Who is wrong?"
+    ],
+    "options": [
+      { "text": "Amelia" },
+      { "text": "Ricky" },
+      { "text": "Both are wrong" },
+      { "text": "Neither is wrong" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/5.png"
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "Based on the diagram, Nick says the answer to the division is ",
+      { "fraction": { "whole": "", "numerator": 121, "denominator": 91 } },", whereas Carter says it is ",
+      { "fraction": { "whole": "", "numerator": 77, "denominator": 143 } },". Who is wrong?"
+    ],
+    "options": [
+      { "text": "Nick" },
+      { "text": "Carter" },
+      { "text": "Both are wrong" },
+      { "text": "Neither is wrong" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/6.png"
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "Based on the fractions, Mia says the answer to the division is ",
+      { "fraction": { "whole": "", "numerator": 12, "denominator": 9 } },", whereas Noah says it is ",
+      { "fraction": { "whole": "", "numerator": 4, "denominator": 27 } },". Who is right?"
+    ],
+    "options": [
+      { "text": "Mia" },
+      { "text": "Noah" },
+      { "text": "Both are correct" },
+      { "text": "Neither is correct" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/7.png"
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "Based on the fractions, Amelia says the answer to the division is ",
+      { "fraction": { "whole": "", "numerator": 6, "denominator": 5 } },", whereas Olivia says it is ",
+      { "fraction": { "whole": "", "numerator": 3, "denominator": 10 } },". Who is right?"
+    ],
+    "options": [
+      { "text": "Amelia" },
+      { "text": "Olivia" },
+      { "text": "Both are correct" },
+      { "text": "Neither is correct" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/8.png"
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "A tray has ",
+      { "fraction": { "whole": "", "numerator": 3, "denominator": 5 } }," of its biscuits left. They are packed equally into 5 boxes. How much of the tray does each box get?"
+    ],
+    "options": [
+      {"fraction": {"whole": "","numerator": 1, "denominator": 5}},
+      {"fraction": {"whole": "","numerator": 3, "denominator": 25}},
+      {"fraction": {"whole": "","numerator": 3, "denominator": 5}},
+      {"fraction": {"whole": "","numerator": 1, "denominator": 10}}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "Ella solved the following division. Is her answer right?"
+    ],
+    "options": [
+      { "text": "Yes" },
+      { "text": "No" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/9.png"
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "Lara says that if she divides a ",
+      { "fraction": { "whole": "", "numerator": 2, "denominator": 3 } }," slice of cake into three equal parts, each part is ",
+      { "fraction": { "whole": "", "numerator": 2, "denominator": 9 } }," of the whole cake. Is she correct?"
+    ],
+    "options": [
+      { "text": "Yes" },
+      { "text": "No" }
+    ],
+    "answer": 0
+  }
+]
+
+
+
+    }
+  ]
+}
